@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Nexus",
+  "description": "A futuristic, immersive chat interface for interacting with Google Gemini models. Features a cinematic setup experience for API key configuration and model selection.",
+  "requestFramePermissions": []
+}
